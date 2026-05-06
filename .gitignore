@@ -1,0 +1,11 @@
+# Build artifacts
+*.class
+*.bak
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.iml
